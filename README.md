@@ -1,64 +1,28 @@
-<div align="center">
-<!-- Header Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=150&section=header"/>
-<!-- Neon Intro -->
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=36&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=900&lines=BUILDING+THE+FUTURE+ONE+LINE+AT+A+TIME;WELCOME+TO+MY+CYBER+REALM;I'M+BHAVYA+PANDEY" />
-<!-- Retro Coder GIF -->
-<img src="https://raw.githubusercontent.com/PseudoBhavya/PseudoBhavya/main/assets/retro-coder.gif"
-style="border-radius: 15px; width: 90%; max-width: 950px; box-shadow: 0 0 20px #6C63FF55;"
-alt="Retro Coder GIF" />
-<!-- Divider -->
-<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" height="2" />
-</div>
----
-## 🚀 Current Focus
-- 💻 Full-Stack Development & Software Engineering  
-- 🔐 Cybersecurity, Zero-Trust Architectures  
-- 🤖 Artificial Intelligence + Automation  
-- ⚡ System Design & Performance Engineering  
-- 🎨 UI/UX experimentation & creative frontend animations  
----
-## 🧠 Skills & Tools
-<div align="center">
-<!-- Languages -->
-<img src="https://skillicons.dev/icons?i=c,cpp,js,ts,python,java,php,ruby&theme=dark" height="75"/>
-<br/>
-<!-- Frontend -->
-<img src="https://skillicons.dev/icons?i=react,angular,html,css,bootstrap,figma,photoshop,blender&theme=dark" height="75"/>
-<br/>
-<!-- Backend / Tools -->
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,mongodb,mysql,postgres,sqlite,nginx,docker,git,linux,postman&theme=dark" height="75"/>
-</div>
----
-## 📊 GitHub Stats
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=PseudoBhavya&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=PseudoBhavya&theme=tokyonight&hide_border=true" height="170" />
-<br/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PseudoBhavya&layout=compact&theme=tokyonight&hide_border=true" height="170" />
-</div>
----
-## 🐍 Contribution Snake (Dark Mode)
-<div align="center">
-![Snake animation](https://raw.githubusercontent.com/PseudoBhavya/PseudoBhavya/output/github-snake-dark.svg)
-</div>
----
-## 🌍 Connect With Me
-<div align="center">
-<a href="mailto:bhavyapandey446@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white&style=for-the-badge" />
-</a>
-<a href="https://www.linkedin.com/in/bhavya-pandey-6247a8324/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge" />
-</a>
-<a href="https://www.instagram.com/bhaxya__/">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white&style=for-the-badge" />
-</a>
-<a href="https://discord.com/users/773066175956385814">
-  <img src="https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white&style=for-the-badge" />
-</a>
-</div>
----
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=120&section=footer" />
-</div>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=pseudobhavya"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=pseudobhavya&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179799126%3Fu%3De930d8646eb02912542e4aac1cdf8018354ab528%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=pseudobhavya&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179799126%3Fu%3De930d8646eb02912542e4aac1cdf8018354ab528%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Bhavya Pandey 's projects" />
+</picture></a>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=pseudobhavya&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=pseudobhavya&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+</picture>
+
+<a href="https://github.com/pseudobhavya">GitHub</a>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=pseudobhavya&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=pseudobhavya&mode=dark&v=2026-11-11" width="100%" alt="About Bhavya Pandey : Open-source maintainer" />
+</picture>
+
+### Up close
+
+<a href="https://github.com/PseudoBhavya/SecurityManager_CS_Course"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=pseudobhavya&i=0&r=SecurityManager_CS_Course&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=pseudobhavya&i=0&r=SecurityManager_CS_Course&mode=dark&v=2026-11-11" width="49%" alt="SecurityManager_CS_Course: " /></picture></a> <a href="https://github.com/PseudoBhavya/PersonalPortfolio"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=pseudobhavya&i=1&r=PersonalPortfolio&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=pseudobhavya&i=1&r=PersonalPortfolio&mode=dark&v=2026-11-11" width="49%" alt="PersonalPortfolio: " /></picture></a>
+<a href="https://github.com/PseudoBhavya/Sorted_AlgoVisualizer"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=pseudobhavya&i=2&r=Sorted_AlgoVisualizer&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=pseudobhavya&i=2&r=Sorted_AlgoVisualizer&mode=dark&v=2026-11-11" width="49%" alt="Sorted_AlgoVisualizer: " /></picture></a> <a href="https://github.com/PseudoBhavya/Flask_Development_Demo"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=pseudobhavya&i=3&r=Flask_Development_Demo&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=pseudobhavya&i=3&r=Flask_Development_Demo&mode=dark&v=2026-11-11" width="49%" alt="Flask_Development_Demo: " /></picture></a>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=pseudobhavya&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=pseudobhavya&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
+
+<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=pseudobhavya">GitSkins</a></sub>
